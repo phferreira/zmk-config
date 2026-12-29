@@ -33,7 +33,8 @@
         vill: new_macro {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp SPACE &kp Q>;
+            bindings = <&kp SPACE &kp Q>, <&macro_press>, <&kp SPACE &kp Q>;
+
             label = "NEW_MACRO";
             wait-ms = <24000>;
             tap-ms = <5>;
