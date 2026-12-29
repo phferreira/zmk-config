@@ -33,7 +33,7 @@
         vill: new_macro {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp SPACE &kp Q>, <&macro_wait_time 1000>;
+            bindings = <&kp SPACE &kp Q>, <&macro_wait_time 24000>;
 
             label = "NEW_MACRO";
             wait-ms = <5>;
@@ -44,13 +44,6 @@
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&vill &vill &vill &vill &vill>;
-            label = "TEN_VILL";
-        };
-
-        ten_vill: ten_vill {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings = <&five_vill &five_vill>;
             label = "TEN_VILL";
         };
     };
@@ -94,7 +87,7 @@
 
             bindings = <
 &studio_unlock  &kp F1                &kp F2        &kp F3    &kp F4  &kp F5                    &kp F6          &kp F7          &kp F8         &kp F9           &kp F10            &kp F11
-&none           &ten_vill             &none         &none     &none   &none                     &kp INSERT      &kp HOME        &kp PAGE_UP    &kp PRINTSCREEN  &none              &kp F12
+&none           &five_vill            &none         &none     &none   &none                     &kp INSERT      &kp HOME        &kp PAGE_UP    &kp PRINTSCREEN  &none              &kp F12
 &kp DELETE      &none                 &none         &none     &none   &none                     &kp LEFT_ARROW  &kp DOWN_ARROW  &kp UP_ARROW   &kp RIGHT_ARROW  &kp RIGHT_BRACKET  &kp BACKSLASH
 &trans          &kp NON_US_BACKSLASH  &none         &kp SEMI  &none   &none   &none     &none   &kp DELETE      &kp END         &kp PAGE_DOWN  &none            &kp MINUS          &kp EQUAL
                                       &kp LEFT_GUI  &none     &none   &none   &trans    &trans  &mo 2           &kp RIGHT_ALT   &kp RCTRL      &kp RIGHT_GUI
