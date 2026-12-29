@@ -33,18 +33,18 @@
         vill: new_macro {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp SPACE &kp Q>, <&macro_wait_time 24000>;
-
+            bindings = <&kp SPACE &kp Q>;
             label = "NEW_MACRO";
             wait-ms = <5>;
             tap-ms = <5>;
         };
 
-        five_vill: ten_vill {
+        five_vill: five_vill {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&vill &vill &vill &vill &vill>;
-            label = "TEN_VILL";
+            label = "FIVE_VILL";
+            wait-ms = <24000>;
         };
     };
 
